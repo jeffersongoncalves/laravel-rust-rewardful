@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-rewardful"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Rewardful API client for Laravel for Rust: affiliates, affiliate links, referrals and commissions"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-rewardful"
+keywords = ["laravel", "rewardful", "affiliate", "referral", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
