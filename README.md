@@ -2,6 +2,10 @@
 
 # Laravel Rust Rewardful
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-rewardful?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-rewardful/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-rewardful/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-rewardful/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-rewardful?style=flat-square)](LICENSE.md)
+
 [Rewardful](https://www.rewardful.com/) API client for [Laravel for Rust](https://laravel.com/rust): affiliates, affiliate links, referrals and commissions.
 
 Rust port of [jeffersongoncalves/laravel-rewardful](https://github.com/jeffersongoncalves/laravel-rewardful). Failures are `Err` with Rewardful's status and message (or the raw body).
