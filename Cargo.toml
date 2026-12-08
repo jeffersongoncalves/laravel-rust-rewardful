@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-rewardful"
+name = "jeffersongoncalves-laravel-rust-rewardful"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Rewardful API client for Laravel for Rust: affiliates, affiliate 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-rewardful"
 keywords = ["laravel", "rewardful", "affiliate", "referral", "api-client"]
+
+[lib]
+name = "laravel_rust_rewardful"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
