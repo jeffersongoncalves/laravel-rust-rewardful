@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-rewardful](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-rewardful = { git = "https://github.com/jeffersongoncalves/laravel-rust-rewardful" }
+laravel-rust-rewardful = "0.1"
 ```
 
 ```rust
